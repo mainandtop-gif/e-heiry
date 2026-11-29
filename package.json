@@ -1,0 +1,13 @@
+{
+  "name": "e-heyri",
+  "version": "1.0.0",
+  "private": true,
+  "description": "e편한세상 헤이리 모바일 랜딩 페이지",
+  "dependencies": {
+    "nodemailer": "^6.9.9"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  }
+}

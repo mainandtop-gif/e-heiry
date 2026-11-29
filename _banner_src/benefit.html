@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<!-- 분양조건 배너 원본. 수정 후 크롬 헤드리스로 assets/images/banner_benefit.jpg 로 다시 캡처 (1600x860) -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1600px;height:860px;overflow:hidden}
+body{font-family:'Noto Sans KR','Malgun Gothic',sans-serif;color:#fff;position:relative;background:#0F1C2B}
+.bg{position:absolute;inset:0;background:url('../assets/images/visual1.jpg') center 60%/cover}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,18,29,.80) 0%,rgba(9,18,29,.86) 40%,rgba(9,18,29,.96) 100%)}
+.wrap{position:relative;height:100%;padding:62px 70px 0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:22px}
+.cloud{width:92px;height:44px;background:url('../assets/images/logo.png') center/contain no-repeat}
+.brand{font-size:40px;font-weight:900;letter-spacing:-.5px}
+.pill{margin-left:auto;background:#F26522;font-size:30px;font-weight:900;padding:12px 32px;border-radius:40px;letter-spacing:-.5px}
+h1{margin-top:30px;font-size:88px;font-weight:900;letter-spacing:-3px;line-height:1.1}
+h1 em{font-style:normal;color:#FF7A35}
+.grid{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.c{background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16);border-radius:22px;padding:30px 34px 32px;position:relative;overflow:hidden}
+.c::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:#F26522}
+.c .k{font-size:30px;font-weight:700;color:#FFB08A;letter-spacing:-.5px}
+.c .v{margin-top:6px;font-size:72px;font-weight:900;letter-spacing:-3px;line-height:1.1;white-space:nowrap}
+.c .v small{font-size:46px;letter-spacing:-1.5px}
+.c.hot{background:#F26522;border-color:#F26522}
+.c.hot::before{background:#fff}
+.c.hot .k{color:#FFE3D4}
+.foot{margin-top:auto;height:100px;display:flex;align-items:center;justify-content:space-between;border-top:2px solid rgba(255,255,255,.14)}
+.tel{font-size:44px;font-weight:900;letter-spacing:-1px}
+.tel span{color:#FF7A35}
+.note{font-size:21px;color:rgba(255,255,255,.55);text-align:right;line-height:1.5}
+</style></head>
+<body>
+<div class="bg"></div><div class="shade"></div>
+<div class="wrap">
+  <div class="top"><div class="cloud"></div><div class="brand">e편한세상 헤이리</div><div class="pill">특별 분양조건</div></div>
+  <h1>지금 계약하면, <em>바로 내 집</em></h1>
+  <div class="grid">
+    <div class="c hot"><div class="k">기다림 없이</div><div class="v">즉시입주</div></div>
+    <div class="c"><div class="k">실입주금</div><div class="v"><small>최소</small> 5천만원</div></div>
+    <div class="c"><div class="k">대출</div><div class="v">60~70%</div></div>
+    <div class="c"><div class="k">무이자</div><div class="v">잔금유예</div></div>
+    <div class="c"><div class="k">계약 시</div><div class="v">파격 혜택</div></div>
+    <div class="c hot"><div class="k">옵션</div><div class="v">무상 제공</div></div>
+  </div>
+  <div class="foot">
+    <div class="tel">분양문의 <span>1666-6459</span></div>
+    <div class="note">※ 대출 한도·조건은 개인 신용 및 소득에 따라 달라질 수 있습니다.<br>※ 혜택 및 분양조건은 사전 예고 없이 변경될 수 있습니다.</div>
+  </div>
+</div>
+</body></html>
