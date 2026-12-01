@@ -913,6 +913,9 @@ input[type=date].form-input::-webkit-calendar-picker-indicator{opacity:.55;curso
         if(data.success){
           /* 메타 픽셀: 방문예약 접수 성공 = 리드 */
           if(window.fbq) fbq('track','Lead',{content_name:'방문예약', content_category:unitSel.value||''});
+          /* 방문 희망 날짜·시간까지 고른 접수 = 예약(Schedule), 방문 의지 높은 리드 */
+          if(window.fbq && visitDate.value && visitTime.value)
+            fbq('track','Schedule',{content_name:'방문예약', content_category:unitSel.value||''});
           if(visitDate.value && visitTime.value){
             const d=new Date(visitDate.value+'T00:00:00');
             successMsg.innerHTML =
